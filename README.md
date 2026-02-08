@@ -44,8 +44,12 @@ Estas acciones son los métodos de la clase Robot a la que deberemos instanciar 
     - muestra_cara(num)
     
 ## Funcionamiento de LuMoBot
+Primeramente deberemos guardar la librería **lumobotlib** en la propia placa.
 Para poder usar el robot necesitaremos crear un **objeto** de la clase **Robot**, de esta manera podremos acceder a las diferentes funcionalidades.
 ```python
+# Primero importamos la libnrería que controla al LumoBot
+from lumobotlib import *
+
 coche = Robot() # De esta manera ya tenemos acceso a las acciones del robot
 
 # Movilidad el robot
@@ -62,6 +66,7 @@ coche.girar_90_derecha()
 
 ## Usando la clase *Pantalla* para mostrar texto
 ```python
+from lumobotlib import *
 coche = Robot()
 
 # Texto inicial
@@ -78,7 +83,7 @@ coche.muestra_cara(3) # El número indica la expresión a mostrar según tabla
 
 En el siguiente ejemplo el robot reacciona cuando le acercamos cualquier objeto a menos de **10cm**, cuando reacciona por **5ª vez** el programa se detiene y el robot muestra una cara de enfado.
 ```python
-from LumobotLib import *
+from lumobotlib import *
 import utime
 
 coche = Robot() # Creamos nuestro objeto coche
